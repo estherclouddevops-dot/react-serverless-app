@@ -1,0 +1,35 @@
+/* src/App.css */
+.App {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #000000, #111111);
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.App-header {
+  max-width: 700px;
+  padding: 32px;
+  border-radius: 12px;
+  backdrop-filter: blur(4px);
+  text-align: center;
+}
+
+.App-header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.App-header p {
+  margin-bottom: 1rem;
+  opacity: 0.85;
+}
+
+.App-header a {
+  color: #9be7ff;
+  text-decoration: none;
+  font-weight: 600;
+}
